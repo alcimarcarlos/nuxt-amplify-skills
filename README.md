@@ -46,8 +46,8 @@ Este pacote não é uma aplicação final. Ele é uma coleção portátil de ins
 
 | Skill | Quando usar |
 | --- | --- |
-| `amplify-nuxt-nitro-server` | Integrates AWS Amplify Gen 2 in Nitro routes and middleware (server/api, server/middleware) with isolated request context: runWithAmplifyServerContext, cookies via H3Event, and runAmplifyApi utility. Use for server/api with Auth/Data, Cognito-protected endpoints, and BFF hardening. |
-| `amplify-nuxt-ssr-plugins` | Configures Nuxt plugins (.client/.server) for AWS Amplify Gen 2 with SSR: Amplify.configure(amplify_outputs), typed generateClient, runWithAmplifyServerContext, Cognito cookies via useCookie, and provide in useNuxtApp. Use for universal rendering and data fetching. |
+| `amplify-nuxt-nitro-server` | AWS Amplify Gen 2 in Nitro: runWithAmplifyServerContext, H3 cookies, Cognito API routes. Trigger on server-side Amplify. |
+| `amplify-nuxt-ssr-plugins` | AWS Amplify Gen 2 in Nuxt SSR: typed generateClient, useCookie, provide in useNuxtApp. Trigger on universal Amplify. |
 
 ## Qualidade e Validação
 
