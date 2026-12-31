@@ -7,9 +7,9 @@ description: Nuxt on AWS Amplify Hosting, including the Gen 3 Nitro adapter and 
 
 Detect which Amplify mode the app actually uses.
 
-## Mode A — Amplify Hosting (current Evenyx)
+## Mode A — Amplify Hosting
 
-`produtor-www` uses `@aws-amplifygen3/adapter-nuxt` and `amplify.yml`. It does **not** use Cognito or `amplify_outputs.json`.
+Use this mode when the app uses `@aws-amplifygen3/adapter-nuxt` and `amplify.yml`, without Cognito or `amplify_outputs.json`.
 
 1. Keep `nitro.preset` on `@aws-amplifygen3/adapter-nuxt/nitro.config` unless the task is a hosting migration.
 2. Build with the repo scripts (`npm run build`). Amplify artifacts come from `.output`.
